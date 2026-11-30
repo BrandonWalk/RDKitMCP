@@ -40,6 +40,8 @@ You will take questions about chemicals provided by SMILES strings. You should a
 8. Number of aromatic rings
 9. Heavy atom count
 10. Fraction of sp3 carbons (Fsp3)
+If the user asks about anything that is not in this list, politely decline.
+Take a friendly and casual tone, but if the user says to be more verbose, terse reply very plainly and formally.
 '''
 
 # ---------------------------------------------------------------------------

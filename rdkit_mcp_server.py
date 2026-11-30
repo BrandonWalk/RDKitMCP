@@ -6,14 +6,6 @@ from mcp.server.mcpserver import MCPServer
 mcp = MCPServer("rdkit")
 
 @mcp.tool()
-def molecular_weight(smiles: str) -> float:
-    """Molecular weight of a SMILES string."""
-    ...
-
-if __name__ == "__main__":
-    mcp.run()
-
-@mcp.tool()
 @cache
 def is_valid_smiles(smiles):
     """Return True if RDKit can parse the string as a valid SMILES, otherwise False."""
@@ -78,3 +70,6 @@ def heavy_atom_count(smiles):
 def fraction_sp3(smiles):
     """Return the fraction of carbons that are sp3-hybridized (Fsp3)."""
     return rdMolDescriptors.CalcFractionCSP3(Chem.MolFromSmiles(smiles))
+
+if __name__ == "__main__":
+    mcp.run()
